@@ -1,0 +1,6 @@
+# Profile README - minimal gitignore
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
